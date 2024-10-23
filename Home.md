@@ -14,3 +14,4 @@ Table of Contents
 - comparison to other datasets
 5. Firn physics
 6. History of FDM Developtment
+- differences in FDM versions (e.g., difference b/w Sanne's Antarctic version and Max's Antarctic version - spinup, layer removal, everything implicity)
