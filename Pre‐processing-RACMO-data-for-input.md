@@ -23,13 +23,10 @@ The structure of the pre-processing expects one directory that includes the raw 
 
 # Pre-processing steps
 
-0. *Most* filepaths and settings (e.g., start and end years) are set in `run_sc_job.sc`. Filepaths to the raw RACMO data and the prefixes for those files need to be set in `makeFDMyears_FGRN055` (see below).
+0. *Most* filepaths and settings (e.g., start and end years) are set in `run_sc_job.sc`. Filepaths to the raw RACMO data and the prefixes for those files need to be set in `makeFDMyears_FGRN055`.
 1. Decadal files for each variable are divided into years using `makeFDMyears_FGRN055` and `all_makeFDMyears_FGRN055`.
 2. The years are then split into longitudinal strips, and then a timeseries from all years are stitched together for each variable in `makeFDMfiles_FGRN055` and `all_makeFDMfiles_FGRN055`.
 3. Averages from the timeseries for the given period in `makeFDMaveragess_FGRN055` and `all_makeFDMaverages_FGRN055.
 
-In the `all_*` files, the job name, variable list, and script name (see below) are set, and `run_sc_job` is called for each variable in the list.
+In the `all_*` files, the variable list and script name (years, files, or averages) is set, and `run_sc_job` is called for each variable in the list.
 
-All `all_*` files call `run_sc_job.sc`, which sets paths, settings, creates and writes the jobfile with the given SLURM batch instructions, and submits the job. 
-
-The `make*` files are the work is done.
