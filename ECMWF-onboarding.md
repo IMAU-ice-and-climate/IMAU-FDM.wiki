@@ -1,10 +1,8 @@
 # Intro to the ECMWF
 
-## Set up 
+## Set up ssh
 
 Reference link: https://www.ecmwf.int/en/computing/access-computing-facilities/how-log
-
-To set up ssh:
 
 1. install teleport <=13 from [website](https://goteleport.com/download/) (do not use brew! installs version > 13)
 2. `teleport-login` (might need to add `--force-clean`)
