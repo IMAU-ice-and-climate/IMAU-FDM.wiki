@@ -1,7 +1,7 @@
 **IMAU-FDM output is stored in three files for all locations separately.**
 
 **The 3 files include:**
-- 1D >> 10 day output of: surface elevation change (zs), firn air content (FAC), runoff (Runoff), total liquid water content (TotLwc), ice mass (icemass), fresh snow density (Rho0), refreezing (refreeze), rainfall input (rain), melt input (melt), snowfall input (snowfall), and vertical velocity at the firn top surface (vtot) including changes due to snowfall (vsnow), densification (vvfc), melt (vmelt), snowdrift erosion (vsnd), sublimation (vsub) and bouyancy (vbuoy). 
+- 1D >> 10 day output of: surface elevation change (zs), firn air content (FirnAir), runoff (Runoff), total liquid water content (TotLwc), ice mass (icemass), fresh snow density (Rho0), refreezing (refreeze), rainfall input (rain), melt input (melt), snowfall input (snowfall), and vertical velocity at the firn top surface (vtot) including changes due to snowfall (vsnow), densification (vvfc), melt (vmelt), snowdrift erosion (vsnd), sublimation (vsub) and bouyancy (vbuoy). 
 
 - 2D >> 30-day output of: density, temperature, age, liquid water content (lwc), depth and density change for each model layer. (up to 3000 layers between 3 to 15 cm)
 
