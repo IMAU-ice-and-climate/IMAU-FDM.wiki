@@ -5,6 +5,7 @@ Table of Contents
 1. [Pre-process RACMO input](https://github.com/IMAU-ice-and-climate/IMAU-FDM/wiki/Pre%E2%80%90processing-RACMO-data-for-input) (init)
 2. [Set up FDM](https://github.com/IMAU-ice-and-climate/IMAU-FDM/wiki/Setting-up-the-FDM) (rundir/source)
 - MO fits & tuning etc 
+- list of variables FDM
 3. [Run FDM](https://github.com/IMAU-ice-and-climate/IMAU-FDM/wiki/Running-the-FDM) (rundir)
 - path and model settings
 4. [Post-process output](https://github.com/IMAU-ice-and-climate/IMAU-FDM/wiki/Post%E2%80%90processing-FDM-output) (post-process)
